@@ -673,6 +673,7 @@ a {
 }
 
 .viewer-frame {
+  position: relative;
   display: grid;
   min-height: 300px;
   max-height: min(70vh, 780px);
@@ -684,7 +685,19 @@ a {
   box-shadow: 0 20px 70px rgba(0, 0, 0, .38);
 }
 
-.viewer-frame img {
+.viewer-qr-code {
+  position: absolute;
+  z-index: 1;
+  top: 12px;
+  left: 12px;
+  width: 64px;
+  height: 64px;
+  padding: 4px;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.viewer-frame > #viewerImage {
   display: block;
   width: 100%;
   max-height: min(70vh, 780px);
