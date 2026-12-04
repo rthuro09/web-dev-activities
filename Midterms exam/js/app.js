@@ -68,6 +68,7 @@ function createCharacterCard(character) {
     const viewerUrl = new URL("view.html", window.location.href);
     viewerUrl.searchParams.set("image", character.image);
     viewerUrl.searchParams.set("name", character.name);
+    viewerUrl.searchParams.set("id", String(character.id));
     imageLink.href = viewerUrl.href;
     image.src = character.image;
   } else {
